@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <div class="top-bar">
+      <div class="time-block">
+        <div id="clock" class="time">--:--</div>
+        <div id="date" class="date">Cargando...</div>
+      </div>
+      <div class="weather-now">
+        <div id="temp-now" class="temp-big">--°</div>
+        <div id="desc-now" class="temp-desc">Cargando clima...</div>
+        <div class="location">📍 Burjassot, Valencia</div>
+      </div>
+    </div>
+
+    <div class="section-title">Hoy por horas</div>
+    <div id="hourly" class="hourly-scroll"></div>
+
+    <div class="section-title">Próximos 7 días</div>
+    <div id="weekly" class="week-grid"></div>
+
+    <div class="section-title">Eventos de este mes</div>
+    <div id="events" class="events-list">
+      <div class="event-loading">Conectando con Google Calendar...</div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
